@@ -1,0 +1,19 @@
+# Data files (too large; see README for data source)
+data/*.parquet
+data/*.csv
+data/*.xlsx
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
